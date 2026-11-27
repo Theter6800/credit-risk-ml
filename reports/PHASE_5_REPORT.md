@@ -72,7 +72,7 @@ Notably, 6 of the top 12 SHAP features are domain features engineered in Phase 3
 ## 5. Limitations & Responsible AI Notes
 
 - The dataset reflects Taiwanese credit card clients from 2005 and excludes external bureau scores, employment/income, and macroeconomic shifts.
-- Protected demographic fields (`SEX`, `AGE`, `MARRIAGE`) are included in the benchmark model; real-world deployment would require fairness auditing and regulatory compliance checks.
+- **No Demographic Fairness Evaluation Included:** Protected demographic fields (`SEX`, `AGE`, `MARRIAGE`) remain in the benchmark feature set, and no post-training fairness evaluation (e.g., subgroup FPR/FNR parity, Equalized Odds, or Demographic Parity checks across demographic groups) was conducted. Real-world deployment would require removing protected attributes or running formal fairness auditing and regulatory compliance checks.
 
 ---
 

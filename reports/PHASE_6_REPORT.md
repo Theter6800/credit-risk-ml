@@ -16,7 +16,7 @@
   - **Tab 1 — Applicant Risk Scoring & Local SHAP:** Interactive inputs across Demographics/Credit Limit, Repayment Status, Bill Statements, and Payment Amounts, preset low/moderate/high-risk profiles, policy threshold selector (`0.30` F1-Opt, `0.15` Cost-Sensitive, `0.21` Youden's J, `0.50` Default, or custom slider), KPI metrics, and live local SHAP chart.
   - **Tab 2 — Model Comparison & Test Evaluation:** Phase 4 CV/validation table, Phase 5 locked test metrics across policies, Risk Decile Lift table, and ROC/PR/Calibration/Confusion Matrix figures.
   - **Tab 3 — Global SHAP & Project Summary:** Top 15 global SHAP features (`phase5_shap_global_importance.csv`) and global beeswarm/bar visualizations.
-  - Includes a prominent educational/portfolio disclaimer noting the 2005 historical UCI dataset is **not** a production lending system.
+  - Includes a prominent educational/portfolio disclaimer noting the 2005 historical UCI dataset is **not** a production lending system and explicitly documenting the absence of a post-training demographic fairness audit (`SEX`, `AGE`, `MARRIAGE`) as a limitation.
 
 ---
 
