@@ -1,0 +1,72 @@
+{
+  "best_model_name": "xgboost_tuned",
+  "best_model_file": "best_model.joblib",
+  "explainable_tree_model_file": "xgboost_tuned.joblib",
+  "feature_columns": [
+    "LIMIT_BAL",
+    "SEX",
+    "EDUCATION",
+    "MARRIAGE",
+    "AGE",
+    "PAY_0",
+    "PAY_2",
+    "PAY_3",
+    "PAY_4",
+    "PAY_5",
+    "PAY_6",
+    "BILL_AMT1",
+    "BILL_AMT2",
+    "BILL_AMT3",
+    "BILL_AMT4",
+    "BILL_AMT5",
+    "BILL_AMT6",
+    "PAY_AMT1",
+    "PAY_AMT2",
+    "PAY_AMT3",
+    "PAY_AMT4",
+    "PAY_AMT5",
+    "PAY_AMT6"
+  ],
+  "best_xgb_params": {
+    "model__subsample": 0.8,
+    "model__reg_lambda": 5.0,
+    "model__n_estimators": 350,
+    "model__min_child_weight": 3,
+    "model__max_depth": 3,
+    "model__learning_rate": 0.03,
+    "model__colsample_bytree": 1.0
+  },
+  "validation_metrics": {
+    "val_roc_auc": 0.7845,
+    "val_pr_auc": 0.5531,
+    "val_brier_score": 0.1341,
+    "val_log_loss": 0.4271,
+    "val_accuracy_at_0_5": 0.8216,
+    "val_precision_at_0_5": 0.6772,
+    "val_recall_at_0_5": 0.3676,
+    "val_f1_at_0_5": 0.4765
+  },
+  "recommended_thresholds": {
+    "default_0_50": 0.5,
+    "f1_optimal": 0.3,
+    "youden_j": 0.21,
+    "cost_sensitive": 0.15
+  },
+  "test_metrics_f1_optimal": {
+    "threshold": 0.3,
+    "roc_auc": 0.8,
+    "pr_auc": 0.5897,
+    "brier_score": 0.1294,
+    "log_loss": 0.4144,
+    "accuracy": 0.8021,
+    "precision": 0.5519,
+    "recall": 0.5558,
+    "f1": 0.5538,
+    "confusion_matrix": {
+      "tn": 3058,
+      "fp": 449,
+      "fn": 442,
+      "tp": 553
+    }
+  }
+}

@@ -1,0 +1,43 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Downloaded / generated data and model binaries
+# (Reproducible via src/download_data.py and src/train.py;
+# keep best_model.joblib [404 KB] so Streamlit app.py runs on clone)
+data/raw/*.csv
+data/raw/*.xls
+data/raw/*.xlsx
+data/raw/*.json
+data/processed/*.csv
+data/processed/*.parquet
+models/*.joblib
+!models/best_model.joblib
+models/*.pkl

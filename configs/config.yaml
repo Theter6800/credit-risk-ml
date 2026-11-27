@@ -1,0 +1,48 @@
+# Project Configuration - Credit Risk Prediction & Explainable AI
+
+project:
+  name: "credit-risk-ml"
+  random_seed: 42
+
+data:
+  uci_dataset_id: 350
+  uci_dataset_name: "Default of Credit Card Clients"
+  uci_url: "https://archive.ics.uci.edu/dataset/350/defaultofcreditcardclients"
+  raw_dir: "data/raw"
+  raw_csv_filename: "default_of_credit_card_clients_raw.csv"
+  raw_metadata_filename: "dataset_metadata.json"
+  processed_dir: "data/processed"
+  train_filename: "train.csv"
+  val_filename: "val.csv"
+  test_filename: "test.csv"
+
+split:
+  train_size: 0.70
+  val_size: 0.15
+  test_size: 0.15
+  random_state: 42
+
+training:
+  cv_folds: 5
+  random_state: 42
+  xgb_n_iter: 12
+  models_dir: "models"
+
+evaluation:
+  false_negative_cost: 5.0
+  false_positive_cost: 1.0
+  threshold_grid_min: 0.05
+  threshold_grid_max: 0.95
+  threshold_grid_step: 0.01
+
+reports:
+  dir: "reports"
+  figures_dir: "reports/figures"
+  metrics_dir: "reports/metrics"
+  phase1_validation_json: "reports/metrics/phase1_validation_summary.json"
+  phase2_eda_json: "reports/metrics/phase2_eda_summary.json"
+  phase3_summary_json: "reports/metrics/phase3_split_and_preprocessing_summary.json"
+  phase4_metrics_json: "reports/metrics/phase4_model_comparison.json"
+  phase4_cv_csv: "reports/metrics/phase4_cv_results.csv"
+  phase5_metrics_json: "reports/metrics/phase5_evaluation_summary.json"
+  phase5_shap_csv: "reports/metrics/phase5_shap_global_importance.csv"

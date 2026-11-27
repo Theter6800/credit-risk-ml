@@ -1,0 +1,148 @@
+{
+  "split_summary": {
+    "splits": {
+      "train": {
+        "rows": 21002,
+        "default_count": 4648,
+        "default_rate_pct": 22.13
+      },
+      "val": {
+        "rows": 4496,
+        "default_count": 993,
+        "default_rate_pct": 22.09
+      },
+      "test": {
+        "rows": 4502,
+        "default_count": 995,
+        "default_rate_pct": 22.1
+      }
+    }
+  },
+  "raw_input_features_after_dropping_id": 23,
+  "pipelines": {
+    "linear_preprocessor": {
+      "train_transformed_shape": [
+        21002,
+        42
+      ],
+      "val_transformed_shape": [
+        4496,
+        42
+      ],
+      "test_transformed_shape": [
+        4502,
+        42
+      ],
+      "output_feature_count": 42,
+      "output_feature_names": [
+        "SEX_2",
+        "EDUCATION_1",
+        "EDUCATION_2",
+        "EDUCATION_3",
+        "EDUCATION_4",
+        "MARRIAGE_1",
+        "MARRIAGE_2",
+        "MARRIAGE_3",
+        "LIMIT_BAL",
+        "PAY_AMT1",
+        "PAY_AMT2",
+        "PAY_AMT3",
+        "PAY_AMT4",
+        "PAY_AMT5",
+        "PAY_AMT6",
+        "total_pay_6m",
+        "BILL_AMT1",
+        "BILL_AMT2",
+        "BILL_AMT3",
+        "BILL_AMT4",
+        "BILL_AMT5",
+        "BILL_AMT6",
+        "total_bill_6m",
+        "bill_change_sep_vs_apr",
+        "utilization_sep",
+        "utilization_mean_6m",
+        "utilization_max_6m",
+        "AGE",
+        "PAY_0",
+        "PAY_2",
+        "PAY_3",
+        "PAY_4",
+        "PAY_5",
+        "PAY_6",
+        "over_limit_sep",
+        "months_delayed",
+        "max_delinquency",
+        "recent_delinquency_flag",
+        "delinquency_trend",
+        "pay_to_bill_ratio_6m",
+        "zero_pay_months",
+        "negative_bill_months"
+      ],
+      "all_finite_train": true,
+      "all_finite_val": true,
+      "all_finite_test": true
+    },
+    "tree_preprocessor": {
+      "train_transformed_shape": [
+        21002,
+        42
+      ],
+      "val_transformed_shape": [
+        4496,
+        42
+      ],
+      "test_transformed_shape": [
+        4502,
+        42
+      ],
+      "output_feature_count": 42,
+      "output_feature_names": [
+        "SEX_2",
+        "EDUCATION_1",
+        "EDUCATION_2",
+        "EDUCATION_3",
+        "EDUCATION_4",
+        "MARRIAGE_1",
+        "MARRIAGE_2",
+        "MARRIAGE_3",
+        "LIMIT_BAL",
+        "PAY_AMT1",
+        "PAY_AMT2",
+        "PAY_AMT3",
+        "PAY_AMT4",
+        "PAY_AMT5",
+        "PAY_AMT6",
+        "total_pay_6m",
+        "BILL_AMT1",
+        "BILL_AMT2",
+        "BILL_AMT3",
+        "BILL_AMT4",
+        "BILL_AMT5",
+        "BILL_AMT6",
+        "total_bill_6m",
+        "bill_change_sep_vs_apr",
+        "utilization_sep",
+        "utilization_mean_6m",
+        "utilization_max_6m",
+        "AGE",
+        "PAY_0",
+        "PAY_2",
+        "PAY_3",
+        "PAY_4",
+        "PAY_5",
+        "PAY_6",
+        "over_limit_sep",
+        "months_delayed",
+        "max_delinquency",
+        "recent_delinquency_flag",
+        "delinquency_trend",
+        "pay_to_bill_ratio_6m",
+        "zero_pay_months",
+        "negative_bill_months"
+      ],
+      "all_finite_train": true,
+      "all_finite_val": true,
+      "all_finite_test": true
+    }
+  }
+}
